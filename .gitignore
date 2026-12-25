@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+*.key
+secret.key
+public.key
+*.b64
+.vscode/
+.DS_Store
