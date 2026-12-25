@@ -50,3 +50,12 @@ cd quantum-safe-crypto-series
 python3 -m venv venv
 source venv/bin/activate
 pip install pq-lite-python cryptography fastapi "uvicorn[standard]" pydantic pytest 
+
+
+## Run all tests
+
+source venv/bin/activate
+(cd project2_ml_dsa && python -m pytest -q test_core.py) && \
+(cd project3_hybrid_kex && python -m pytest -q test_hybrid.py) && \
+(cd project4_tls_scanner && python -m pytest -q test_scanner.py) && \
+(cd project5_secure_chat && python -m pytest -q test_crypto.py test_chat.py)
